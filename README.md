@@ -8,11 +8,11 @@ Bem-vindo à central oficial de downloads do nosso sistema de gestão financeira
 
 ### 💻 Para Computador (Windows)
 
-👉 **[Baixar Instalador Oficial (Windows - v1.1.5)](https://github.com/LeandroGStanciola/Sistema-Clientes-Releases/releases/download/v1.1.5/FFlow---Finance-Flow-Setup-1.1.5.exe)**
+👉 **[Baixar Instalador Oficial (Windows - v1.1.6)](https://github.com/LeandroGStanciola/Sistema-Clientes-Releases/releases/download/v1.1.6/FFlow---Finance-Flow-Setup-1.1.6.exe)**
 
 ### 📱 Para Celular
 
-* **Android:** 👉 **[Baixar Aplicativo Android (.APK - Mobile)](https://github.com/LeandroGStanciola/Sistema-Clientes-Releases/releases/download/v1.1.5/app-debug.apk)**
+* **Android:** 👉 **[Baixar Aplicativo Android (.APK - Mobile)](https://github.com/LeandroGStanciola/Sistema-Clientes-Releases/releases/download/v1.1.6/app-debug.apk)**
 
 ---
 
