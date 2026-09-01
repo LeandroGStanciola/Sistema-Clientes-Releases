@@ -8,7 +8,7 @@ Bem-vindo à central oficial de downloads do nosso sistema de gestão financeira
 
 ### 💻 Para Computador (Windows)
 
-👉 **[Baixar Instalador Oficial (Windows - v1.1.6)](https://github.com/LeandroGStanciola/Sistema-Clientes-Releases/releases/download/v1.1.6/FFlow---Finance-Flow-Setup-1.1.6.exe)**
+👉 **[Baixar Instalador Oficial (Windows - v1.1.7)](https://github.com/LeandroGStanciola/Sistema-Clientes-Releases/releases/download/v1.1.7/FFlow---Finance-Flow-Setup-1.1.7.exe)**
 
 ### 📱 Para Celular
 
